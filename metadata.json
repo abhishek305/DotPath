@@ -1,0 +1,5 @@
+{
+  "name": "DotPath",
+  "description": "A free, open-source online JSON Editor with a difference checker, tree viewer, and API fetcher.",
+  "requestFramePermissions": []
+}
