@@ -2,6 +2,8 @@
 
 A free, open-source online JSON Editor packed with powerful tools for developers, including a difference checker, tree viewer, and API fetcher.
 
+**[Try it live here!](https://dotpath-pied.vercel.app/)**
+
 ## 🚀 Features
 
 - **JSON Editor**: Powerful code editor powered by Monaco Editor for a VS Code-like experience.
