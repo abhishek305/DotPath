@@ -1,7 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
 # DotPath
 
 A free, open-source online JSON Editor packed with powerful tools for developers, including a difference checker, tree viewer, and API fetcher.
@@ -41,13 +37,7 @@ Make sure you have Node.js installed on your machine.
    npm install
    ```
 
-3. Setup Environment Variables:
-   If you plan to use AI features powered by Gemini, rename `.env.example` to `.env.local` and add your API key:
-   ```env
-   GEMINI_API_KEY=your_api_key_here
-   ```
-
-4. Run the development server:
+3. Run the development server:
    ```bash
    npm run dev
    ```
